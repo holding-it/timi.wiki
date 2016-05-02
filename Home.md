@@ -1,7 +1,7 @@
 # TiMi
 TiMi - Clean Miskolc mobile and web application, to be used as a public failure reporting system, enables citizens to report local problems such as illegal trash dumping, non-working street lights, broken tiles on sidewalks and illegal advertising boards.
 
-#Installation procedure
+# Installation procedure
 
 sudo apt-get update
 
@@ -42,7 +42,7 @@ sudo chmod -R 755 /var/www/timi
 sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/timi.conf
 sudo nano /etc/apache2/sites-enabled/timi.conf
 
-<VirtualHost *:80>
+<p><VirtualHost *:80>
 	ServerAdmin admin@test.com
 	ServerName  example.com
 	ServerAlias www.example.com
@@ -52,7 +52,7 @@ sudo nano /etc/apache2/sites-enabled/timi.conf
 		</Directory>
 		ErrorLog ${APACHE_LOG_DIR}/timi.error.log
 		CustomLog ${APACHE_LOG_DIR}/timi.access.log combined
-</VirtualHost>
+</VirtualHost></p>
 
 sudo a2ensite timi.conf
 
