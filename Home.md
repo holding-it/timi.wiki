@@ -1,5 +1,5 @@
 ## TiMi
-The application enables citizens to share information about leisure events in the city, map located and classified according to its cost and type
+TiMi - Clean Miskolc mobile and web application, to be used as a public failure reporting system, enables citizens to report local problems such as illegal trash dumping, non-working street lights, broken tiles on sidewalks and illegal advertising boards.
 
 ## Requirements
 
