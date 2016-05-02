@@ -42,7 +42,7 @@ sudo chmod -R 755 /var/www/timi
 sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/timi.conf
 sudo nano /etc/apache2/sites-enabled/timi.conf
 
-<p><VirtualHost *:80>
+<VirtualHost *:80>
 	ServerAdmin admin@test.com
 	ServerName  example.com
 	ServerAlias www.example.com
@@ -52,7 +52,7 @@ sudo nano /etc/apache2/sites-enabled/timi.conf
 		</Directory>
 		ErrorLog ${APACHE_LOG_DIR}/timi.error.log
 		CustomLog ${APACHE_LOG_DIR}/timi.access.log combined
-</VirtualHost></p>
+</VirtualHost>
 
 sudo a2ensite timi.conf
 
