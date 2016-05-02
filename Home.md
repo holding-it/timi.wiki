@@ -8,7 +8,7 @@ PHP minimum 5.3.10+ (recommended 5.5+)
 MySQL (InnoDB support required) minimum 5.1+
 unzip
 git
-TiMi is a Drupal based application The purpose of this repository is to automate the process of latest Drupal installation that contains the Vive application source files
+TiMi is a Drupal based application The purpose of this repository is to automate the process of latest Drupal installation that contains the TiMi application source files
 
 ## Installation/Configuration
 
